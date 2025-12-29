@@ -7,19 +7,18 @@
 */
 
 // Start coding here
-function generatePattern (size) {
-    let result = "";
-    for (let i = 1; i <= size; i++) {
-        console.log(size)
+function generatePattern(size) {
+  let result = "";
+  for (let i = 1; i <= size; i++) {
     let row = "";
     for (let j = 1; j <= size; j++) {
-        console.log(size)
-        row = "* "
-        console.log(row)
+      if (i <= j) {
+        row += "* ";
+      }
     }
     result += row + "\n";
-    }
-    return (result)
+  }
+  return result;
 }
 
 console.log(generatePattern(3)); 
